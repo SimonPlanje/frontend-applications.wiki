@@ -8,4 +8,4 @@
 
 
 ### 📚 Research
-* [Waarom React?]()
+* [Waarom React?](https://github.com/SimonPlanje/frontend-applications/wiki/Waarom-react)
