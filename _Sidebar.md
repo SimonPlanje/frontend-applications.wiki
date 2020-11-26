@@ -8,5 +8,4 @@
 
 
 ### 📚 Research
-* [React reseasch]()
-* [External exercises]()
+* [Waarom React?]()
