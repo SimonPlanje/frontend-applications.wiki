@@ -7,5 +7,5 @@
 * [My Code](https://github.com/SimonPlanje/frontend-applications/wiki/MyCode)
 
 
-### 📚 Research
+### 🔥 Vurige gesprekken
 * [Waarom React? (En een beetje over hoe ik deze 6 weken heb ervaren)](https://github.com/SimonPlanje/frontend-applications/wiki/Waarom-react)
