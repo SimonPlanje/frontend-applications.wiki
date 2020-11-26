@@ -9,8 +9,19 @@ Het Datalab van de Volkskrant heeft ons meerdere datasets voorgeschoteld die gaa
 Voor ons de uitdaging om uit deze verschillende datasets interessante relaties te vinden. Door de datasets door te spitten, en zelf nieuwsgierig te worden over de gemeten data, kunnen er leuke en boeiende hypotheses worden opgesteld. Het is de bedoeling om deze bevindingen te documenteren en vooral visualiseren zodat een journalist van de Volkskrant hier eventueel een artikel over zou kunnen gaan publiceren. Het eindwerk wordt een interactieve datavisualisatie op een zelf gebouwde web-app aan de hand van het framework React. De visualisatie verteld een verhaal die de gevonden bevinding uit de datasets duidelijk maakt.
 
 ## Het Concept
+### Onderzoeksvraag
 
-Voor mijn concept heb ik twee grote datasets gebruikt. Een dataset met alle wandelroutes door heel Nederland en de RDW-dataset met daarin alle parkeerplaatsen. 
+> **Waar in Nederland kan het best worden geparkeerd om direct bij een wandel- of fietsroute uit te komen?**
+### Subvragen
+
+- Waar lopen de wandelroutes door Nederland?
+- Welke parkeerplaatsen liggen dichtbij wandelroutes?
+- Bij welke parkeerplaatsen kunnen er invaliden mee met de wandeling?
+- Bij welke parkeerplaatsen kan de elektrische auto worden opgeladen?
+- ~~Bij welke parkeerplaatsen moet je betalen tijdens het wandelen?~~
+- ~~Bij welke wandelroutes is de lucht het schoonst?~~
+
+Om deze vraag te kunnen beantwoorden heb ik twee grote datasets gebruikt. Een dataset met alle wandelroutes door heel Nederland en de RDW-dataset met daarin alle parkeerplaatsen. 
 Ik ga deze twee datasets met elkaar combineren in een visualisatie. Dit wordt een map waarop de gebruiker kan zien welke parkeerplaatsen in de buurt van een wandeling liggen. Ook wordt de gebruiker hier bewuster de hoeveelheid wandelingen er zijn in Nederland.
 
 Ik wil voor mijn user journey de gebruiker zelf "zijn aantal keer wandelen per maand" laten invullen en dit dan vergelijken met wat een gemiddelde Nederlander per maand wandeld. Zo wordt de gebruiker bewust van het feit dat wij als Nederlanders vaker zouden kunnen lopen, omdat het gemiddelde per persoon best laag ligt.

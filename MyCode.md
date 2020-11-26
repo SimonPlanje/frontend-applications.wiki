@@ -1,6 +1,6 @@
 # Mijn Concept
 
-![Plaatje van gehele concept](images/fullConcept.png)
+![Plaatje van gehele concept](images/conceptimage.png)
 
 ## Hoe ga ik mijn components nesten
 Mijn applicatie gaat uit twee delen bestaan, een storytelling deel waarbij de aanleiding van het maken van de visualisatie wordt uitgelegd, en het deel waar de visualisatie te zien is. Dit zijn de componenten "intro" en "visualisation". Deze componentne bestaan weer uit twee losse delen, ook deze heb ik hun eigen component gegeven om de code overzichtelijk te houden. In dit plaatje zie je hoe ik het er dan uiteindelijk uit moet gaan zien.
