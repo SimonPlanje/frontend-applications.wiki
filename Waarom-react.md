@@ -1,2 +1,9 @@
 # Wat vind ik van React? 
 
+Ik vind het heel lastig om hier als beginnende developer een uitgesproken mening over te vormen. Maar aan de hand van de gesprekken die we over react hebben gehad heb ik al wel meer een beeld gekregen van hoe andere frameworks bepaalde dingen aanpakken.  
+
+Uit het gesprek over de frameworks kwam eerst naar voren dat een aantal mensen de hypothese hadden dat React wel het beste framework zou zijn, omdat dit framework al het langst bestaat, en dan waarschijnlijk dus de grootste community heeft. Dit zou volgens ons logische wijs moeten resulteren in het hebben van het beste framework. Toen kwamen de jongens die bezig waren met het framework Svelte alleen met een weerlegging hiervan dat alle frameworks die zijn gemaakt na React vaak een verbeterde versies van React zijn, want waarom zou er anders een nieuw framework worden gemaakt? ;) Het is inderdaad zo dat React een grote community heeft maar, bijvoorbeeld Svelte heeft een de kleinste, maar wel een hele hechte community.
+
+Het grootste verschil tussen de frameworks zit hem vaak in de syntax van de frameworks. Hierin gaat het vaak vooral om smaak, hoewel blijkt dat Svelte vaak de minste hoeveelheid code nodig heeft voor dezelfde hoeveelheid functionaliteit. Reacht heeft bijvoorbeeld JSX wat je nog extra bij moet leren om React te begrijpen. Overigens vind ik toen ik JSX eenmaal begreep React heel overzichtelijk in gebruik. Ik kan zelf nog niet zo goed zeggen hoe dit is in Vue en Svelte. Om dit echt goed te kunnen moet ik denk ik in beide frameworks een keer hebben gewerkt. 
+
+Uiteindelijk kunnen dit soort kleine projecten natuurlijk altijd met elk framework worden gemaakt en is niet het een beter dan het ander. Het is dus voor mij als jonge developer vooral nog een smaak kwestie. 
