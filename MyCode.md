@@ -1,7 +1,4 @@
-# Mijn Concept
-
-![Plaatje van gehele concept](images/conceptimage.png)
-
+# Mijn toepassing van React
 ## Hoe ga ik mijn components nesten
 Mijn applicatie gaat uit twee delen bestaan, een storytelling deel waarbij de aanleiding van het maken van de visualisatie wordt uitgelegd, en het deel waar de visualisatie te zien is. Dit zijn de componenten "intro" en "visualisation". Deze componentne bestaan weer uit twee losse delen, ook deze heb ik hun eigen component gegeven om de code overzichtelijk te houden. In dit plaatje zie je hoe ik het er dan uiteindelijk uit moet gaan zien.
 ![Nesten van mijn componenten](images/component-nesting.png)
@@ -98,5 +95,39 @@ function showInvalid(){
 function showCharge(){
     const showCharge = garages.filter(d => d.id == 'charging' || d.id == 'both')
     setFilterData(showCharge)
+}
+```
+Dit is hoe ik d3 in React heb geïntegreerd, om de datastory compleet te maken heb ik een korte interactieve introductie toegevoegd waar ik onder andere ook states voor gebruik. 
+
+![intro concept](images/introPart.png)
+
+Hiervoor heb ik net zoals voor de visualisatie een apparte component aangemaakt met daarin weer twee kleine components. 
+
+```js
+function Intro(){
+    const [meer, setMeer] = useState('meer')
+    const [numberState, numberUpdate] = useState('0')
+
+
+    return(
+        <div>
+        <WalkCounter numberState={numberState} numberUpdate={numberUpdate} setMeer={setMeer} meer={meer}/>
+        <Story numberUpdate={numberUpdate} numberUpdate={numberState}  meer={meer} setMeer={setMeer}/>
+        </div>
+    )
+}
+```
+In deze component maak ik weer twee states aan: een voor de het weergeven van de ingevulde waarde door de gebruiker. Door deze op te slaan in een state kan deze direct op de pagina worden geupdate. En de ander is voor het weergeven aan de gebruik of hij MEER of MINDER vaak dan de gemiddelde Nederlander loopt. Ook dit wordt als volgt met een state aangepakt.
+
+Wanneer er een aanpassing wordt gedaan van de input van de gebruiker wordt er met de volgende functie naar deze value gekeken. Op basis van het gemiddeld aantal wandelingen dat een Nederlander per maand maakt wordt er bepaald of de gebruiker "meer" of "minder" loopt. 
+```js
+  const userInputHandler = (e) => {
+      if(e.target.value < 2 ){
+        numberUpdate(e.target.value)
+        setMeer('minder')
+      } else if(e.target.value >= 2){
+        numberUpdate(e.target.value)
+        setMeer('meer')
+      }
 }
 ```
