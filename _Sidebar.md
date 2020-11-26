@@ -1,6 +1,6 @@
 ### 💬 General
 * [Home](https://github.com/SimonPlanje/frontend-applications/wiki)
-* [Concept](https://github.com/SimonPlanje/frontend-applications/wiki/Concpet)
+* [Concept](https://github.com/SimonPlanje/frontend-applications/wiki/Concept)
 
 ### 🧠 React
 * [My Code](https://github.com/SimonPlanje/frontend-applications/wiki/MyCode)
