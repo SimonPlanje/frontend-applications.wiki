@@ -8,7 +8,7 @@ Dit ziet er in mijn bestanden in VSCode als volgt uit:
 ![Componenten stuctuur in VSCODE](images/componentsStructure.PNG)
 
 
-## Dataflow & States
+## D3 integratie
 Ik heb besloten om mezelf uit te dagen en te kijken of ik voornamelijk react de controle kan geven over d3. Door bijvoorbeeld het update pattern van d3 door react over te laten nemen. Om te beginnen moet de data worden opgehaald, deze kunnen in states worden gezet om later te kunnen gebruiken en updaten. In de volgend code maak ik voor elk data-endpoint een apparte state aan. Ik maak er 1 extra aan om straks de garages mee te kunnen updaten. Dit is namelijk de enige die ik voor nu wil kunnen updaten.
 
 ```js
@@ -97,10 +97,13 @@ function showCharge(){
     setFilterData(showCharge)
 }
 ```
-Dit is hoe ik d3 in React heb geïntegreerd, om de datastory compleet te maken heb ik een korte interactieve introductie toegevoegd waar ik onder andere ook states voor gebruik. 
+![Kaart eindwerk](images/mapplot.PNG)
+Dit is hoe ik d3 in React heb geïntegreerd. 
 
-![intro concept](images/introPart.png)
+Om de datastory compleet te maken heb ik een korte interactieve introductie toegevoegd waar ik onder andere ook states voor gebruik. 
 
+
+### Introductie
 Hiervoor heb ik net zoals voor de visualisatie een apparte component aangemaakt met daarin weer twee kleine components. 
 
 ```js
@@ -119,7 +122,8 @@ function Intro(){
 ```
 In deze component maak ik weer twee states aan: een voor de het weergeven van de ingevulde waarde door de gebruiker. Door deze op te slaan in een state kan deze direct op de pagina worden geupdate. En de ander is voor het weergeven aan de gebruik of hij MEER of MINDER vaak dan de gemiddelde Nederlander loopt. Ook dit wordt als volgt met een state aangepakt.
 
-Wanneer er een aanpassing wordt gedaan van de input van de gebruiker wordt er met de volgende functie naar deze value gekeken. Op basis van het gemiddeld aantal wandelingen dat een Nederlander per maand maakt wordt er bepaald of de gebruiker "meer" of "minder" loopt. 
+Wanneer er een aanpassing wordt gedaan van de input van de gebruiker wordt er met de volgende functie naar deze value gekeken. De waarde die wordt ingevoerd wordt direct toegevoegd aan de update van de state "numberUpdate", zodat deze direct kan worden weergegeven. Ook wordt er in deze functie op basis van het gemiddeld aantal wandelingen dat een Nederlander per maand maakt bepaald of de gebruiker "meer" of "minder" loopt. Dit wordt gedaan met de `if else` statement.
+
 ```js
   const userInputHandler = (e) => {
       if(e.target.value < 2 ){
@@ -130,4 +134,13 @@ Wanneer er een aanpassing wordt gedaan van de input van de gebruiker wordt er me
         setMeer('meer')
       }
 }
+```
+De input van de gebruiker wordt vergeleken met het aantal keer wandelen van een gemiddelde Nederlander per maand. Het verscihl wordt met de volgende functie berekend: 
+
+```js
+function difference(a,b){return Math.abs(a - b)}
+```
+In de return van de component wordt dan deze functie aangeroepen, waarbij numberUpdate de ingevoerde waarde van de gebruiker is: 
+```js
+<h2>dat is <strong>{difference(numberUpdate, 2)} </strong> keer <strong>{meer}</strong> dan de gemiddelde Nederlander per maand </h2>
 ```
