@@ -80,6 +80,10 @@ function App() {
 }
 ```
 
+### Classes or Hooks
+
+Ik heb vrijwel direct voor gekozen om mijn componenten te schrijven met Hooks. Ik vond vanaf het begin classes al minder leesbaar. Hooks waren mij al snel duidelijk, en vond ik makkelijker in gebruik. Minder code, meer beter. *"Hooks can cover all use cases for classes while providing more flexibility in extracting, testing, and reusing code."*
+
 ## State, setState, useEffect
 
 States zorgen ervoor dat de de react app echt dynamisch kan worden. Met state kunnen er stukken van code worden geupdate zonder dat de hele pagina moet worden herladen. Een state ziet er als volgt uit: 
