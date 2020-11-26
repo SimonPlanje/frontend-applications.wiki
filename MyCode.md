@@ -1,4 +1,9 @@
 # Mijn toepassing van React
+
+Ik ben zowel functional-programming als frontend-data als frontend-applications ingegaan met weinig ervaring in JavaScript. Ik heb daarom ook best wel veel opstart tijd nodig gehad bij de eerste twee vakken. Voor mijn gevoel liep ik mn eigen voeten voorbij. Ik had al enorm veel geleerd voor mijn gevoel, en toen mochten we er opeens ook nog eens een volledig framework bij gaan leren in twee weekjes tijd. Ik had er overigens wel heel veel zin in want dit dit zijn altijd van die dingen die op vacatures voor webdevlopers staan: "minimaal zoveel ervaring met framework zus en zo". Het werkveld komt dichterbij :O
+
+Ik had dus nog geen ervaring met frameworks gelukkig was de documentatie van React goed te volgen en volg ik toevallig iemand op youtube die twee weken geleden een volledige React course heeft uitgebracht. Geen beter moment dus om me in React te gaan verdiepen. Na het volgen van de basic tutorials kon ik gaan beginnen met het implementeren van React in mijn eigen code.
+
 ## Hoe ga ik mijn components nesten
 Mijn applicatie gaat uit twee delen bestaan, een storytelling deel waarbij de aanleiding van het maken van de visualisatie wordt uitgelegd, en het deel waar de visualisatie te zien is. Dit zijn de componenten "intro" en "visualisation". Deze componentne bestaan weer uit twee losse delen, ook deze heb ik hun eigen component gegeven om de code overzichtelijk te houden. In dit plaatje zie je hoe ik het er dan uiteindelijk uit moet gaan zien.
 ![Nesten van mijn componenten](images/component-nesting.png)

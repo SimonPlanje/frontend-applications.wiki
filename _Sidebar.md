@@ -3,8 +3,9 @@
 * [Concept](https://github.com/SimonPlanje/frontend-applications/wiki/Concept)
 
 ### 🧠 React
+* [React fundamentals](https://github.com/SimonPlanje/frontend-applications/wiki/react-fundamentals)
 * [My Code](https://github.com/SimonPlanje/frontend-applications/wiki/MyCode)
-* [Reseasch]()
+
 
 ### 📚 Research
 * [React reseasch]()
