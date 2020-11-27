@@ -149,3 +149,28 @@ In de return van de component wordt dan deze functie aangeroepen, waarbij number
 ```js
 <h2>dat is <strong>{difference(numberUpdate, 2)} </strong> keer <strong>{meer}</strong> dan de gemiddelde Nederlander per maand </h2>
 ```
+
+### Local storage
+
+Als laatst heb ik nog een local storage toegevoegd aan het input veld wat de gebruiker invult bij de introductie. Hiervoor gebruik ik een useEffect() zodat steeds als de numberState wordt aangepast de local storage wordt geupdate. 
+In het volgende stukje code wordt de local storage gelijk gezet aan de numberstate.
+
+```js
+
+useEffect(() => {
+    localStorage.setItem('numberState', (numberState))
+}, [numberState])
+
+```
+
+Dan om te voorkomen dat er niets staat wanneer de pagina wordt in geladen gebruik ik bij het bepalen van de default van de state een if else statement. Deze kijkt of de local storage al een waarde heeft, en als dit niet zo is geeft deze een waarde van 0 terug, wat de default is van het input veld.
+Dus in het volgende stukje code wordt de local storage opgehaald, en als deze nog leeg is wordt een een waarde 0 gereturned.
+
+```js
+
+    const [numberState, numberUpdate] = useState(() => {
+        const localData = localStorage.getItem('numberState')
+        return localData ? localData : '0'
+    })
+
+```
